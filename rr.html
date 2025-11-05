@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>content="width=device-width, initial-scale=1.0">
+    <title>Burger Haven - Juicy, Delicious Burgers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('http://static.photos/food/1200x630/42');
+            background-size: cover;
+            background-position: center;
+        }
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .burger-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-red-600 flex items-center">
+                <i data-feather="coffee" class="mr-2"></i>
+                Burger Haven
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-800 hover:text-red-600">Home</a>
+                <a href="#menu" class="text-gray-800 hover:text-red-600">Menu</a>
+                <a href="#about" class="text-gray-800 hover:text-red-600">About</a>
+                <a href="#contact" class="text-gray-800 hover:text-red-600">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center text-white">
+        <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Juicy Burgers <br> Made With Love</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Handcrafted burgers using locally sourced ingredients for that perfect bite every time.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#menu" class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">View Menu</a>
+                <a href="#contact" class="bg-white hover:bg-gray-100 text-red-600 px-8 py-3 rounded-full font-medium transition duration-300">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Burgers -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16" data-aos="fade-up">Our Signature Burgers</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Burger 1 -->
+                <div class="bg-gray-50 rounded-xl p-6 menu-item transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-center mb-6">
+                        <img src="http://static.photos/food/320x240/1" alt="Classic Burger" class="rounded-full h-40 w-40 object-cover burger-animation">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">The Classic</h3>
+                    <p class="text-gray-600 mb-4">Our signature beef patty with cheddar, lettuce, tomato, and special sauce.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-red-600 font-bold">100,000 som</span>
+                        <button class="bg-red-600 text-white px-4 py-2 rounded-full hover:bg-red-700 transition duration-300">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Burger 2 -->
+                <div class="bg-gray-50 rounded-xl p-6 menu-item transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-center mb-6">
+                        <img src="http://static.photos/food/320x240/2" alt="Bacon Burger" class="rounded-full h-40 w-40 object-cover burger-animation">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Bacon Deluxe</h3>
+                    <p class="text-gray-600 mb-4">Double beef patty with crispy bacon, smoked gouda, and caramelized onions.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-red-600 font-bold">120,000 som</span>
+                        <button class="bg-red-600 text-white px-4 py-2 rounded-full hover:bg-red-700 transition duration-300">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Burger 3 -->
+                <div class="bg-gray-50 rounded-xl p-6 menu-item transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex justify-center mb-6">
+                        <img src="http://static.photos/food/320x240/3" alt="Veggie Burger" class="rounded-full h-40 w-40 object-cover burger-animation">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Veggie Supreme</h3>
+                    <p class="text-gray-600 mb-4">House-made veggie patty with avocado, sprouts, and garlic aioli.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-red-600 font-bold">105,000 som</span>
+                        <button class="bg-red-600 text-white px-4 py-2 rounded-full hover:bg-red-700 transition duration-300">
+                            Add to Order
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section id="menu" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16" data-aos="fade-up">Our Full Menu</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Burgers -->
+                <div class="bg-white rounded-xl p-8 shadow-sm" data-aos="fade-up">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center">
+                        <i data-feather="coffee" class="mr-2 text-red-600"></i>
+                        Burgers
+                    </h3>
+                    <div class="space-y-6">
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between">
+                                <h4 class="font-bold">Classic Cheeseburger</h4>
+                                <span class="text-red-600 font-bold">$8.99</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Beef patty, American cheese, lettuce, tomato, onion, pickles, special sauce</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between">
+                                <h4 class="font-bold">Mushroom Swiss</h4>
+                                <span class="text-red-600 font-bold">$10.99</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Beef patty, Swiss cheese, sautéed mushrooms, garlic aioli</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between">
+                                <h4 class="font-bold">Spicy Jalapeño</h4>
+                                <span class="text-red-600 font-bold">$11.99</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Beef patty, pepper jack cheese, jalapeños, chipotle mayo</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sides & Drinks -->
+                <div class="bg-white rounded-xl p-8 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center">
+                        <i data-feather="box" class="mr-2 text-red-600"></i>
+                        Sides & Drinks
+                    </h3>
+                    <div class="space-y-6">
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between">
+                                <h4 class="font-bold">French Fries</h4>
+                                <span class="text-red-600 font-bold">$3.99</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Hand-cut, double fried with sea salt</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between">
+                                <h4 class="font-bold">Onion Rings</h4>
+                                <span class="text-red-600 font-bold">$4.99</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Beer-battered, served with ranch</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between">
+                                <h4 class="font-bold">Milkshakes</h4>
+                                <span class="text-red-600 font-bold">$5.99</span>
+                            </div>
+                            <p class="text-gray-600 text-sm">Vanilla, chocolate, strawberry, or salted caramel</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <img src="http://static.photos/restaurant/640x360/1" alt="Our Restaurant" class="rounded-xl shadow-lg">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-6">Our Story</h2>
+                    <p class="text-gray-600 mb-4">
+                        Founded in 2010, Burger Haven started as a small food truck with a big dream - to serve the juiciest, most flavorful burgers in town. 
+                    </p>
+                    <p class="text-gray-600 mb-4">
+                        What sets us apart is our commitment to quality. We source our beef from local farms, bake our buns fresh daily, and craft each burger with care.
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        Today, we're proud to be a beloved part of the community, serving smiles one burger at a time.
+                    </p>
+                    <div class="flex space-x-4">
+                        <div class="bg-red-100 p-4 rounded-lg text-center">
+                            <i data-feather="award" class="text-red-600 mx-auto mb-2"></i>
+                            <p class="font-bold">Best Burgers 2023</p>
+                        </div>
+                        <div class="bg-red-100 p-4 rounded-lg text-center">
+                            <i data-feather="heart" class="text-red-600 mx-auto mb-2"></i>
+                            <p class="font-bold">Locally Owned</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16" data-aos="fade-up">Visit Us</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <div class="bg-white p-8 rounded-xl shadow-sm mb-8">
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i data-feather="map-pin" class="mr-2 text-red-600"></i>
+                            Location
+                        </h3>
+                        <p class="text-gray-600">123 Burger Street<br>Foodville, CA 90210</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i data-feather="clock" class="mr-2 text-red-600"></i>
+                            Hours
+                        </h3>
+                        <div class="space-y-2 text-gray-600">
+                            <p><span class="font-medium">du-pay:</span> 11am - 10pm</p>
+                            <p><span class="font-medium">ju-sha:</span> 11am - 11pm</p>
+                            <p><span class="font-medium">yak:</span> 12pm - 9pm</p>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-xl shadow-sm h-full">
+                        <h3 class="text-xl font-bold mb-6 flex items-center">
+                            <i data-feather="mail" class="mr-2 text-red-600"></i>
+                            Contact Us
+                        </h3>
+                        <form class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-gray-700 mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-700 mb-2">Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600"></textarea>
+                            </div>
+                            <button type="submit" class="bg-red-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-red-700 transition duration-300 w-full">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Burger Haven</h3>
+                    <p class="text-gray-400">Serving the community with love and delicious burgers since 2010.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white">Home</a></li>
+                        <li><a href="#menu" class="hover:text-white">Menu</a></li>
+                        <li><a href="#about" class="hover:text-white">About</a></li>
+                        <li><a href="#contact" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-400 mb-2">Subscribe for special offers and updates</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-900 w-full">
+                        <button class="bg-red-600 px-4 py-2 rounded-r-lg hover:bg-red-700">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Burger Haven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noutbook - Premium Laptops & Accessories</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .transition-smooth {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="cpu" class="text-indigo-600 h-8 w-8"></i>
+                        <span class="ml-2 text-xl font-bold text-gray-900">Noutbook</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#" class="text-indigo-600 px-3 py-2 text-sm font-medium">Home</a>
+                    <a href="#" class="text-gray-500 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Products</a>
+                    <a href="#" class="text-gray-500 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Accessories</a>
+                    <a href="#" class="text-gray-500 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Support</a>
+                    <a href="#" class="text-gray-500 hover:text-indigo-600 px-3 py-2 text-sm font-medium">About</a>
+                </div>
+                <div class="flex items-center">
+                    <button class="p-2 rounded-full text-gray-500 hover:text-indigo-600 focus:outline-none">
+                        <i data-feather="search"></i>
+                    </button>
+                    <button class="ml-2 p-2 rounded-full text-gray-500 hover:text-indigo-600 focus:outline-none">
+                        <i data-feather="shopping-cart"></i>
+                    </button>
+                    <button class="ml-2 p-2 rounded-full text-gray-500 hover:text-indigo-600 focus:outline-none md:hidden">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">Powerful Laptops for Creative Minds</h1>
+                    <p class="text-lg md:text-xl mb-8 opacity-90">Experience unmatched performance with our latest collection of premium laptops designed for professionals and creators.</p>
+                    <div class="flex space-x-4">
+                        <button class="bg-white text-indigo-600 hover:bg-gray-100 px-6 py-3 rounded-lg font-medium transition-smooth">Shop Now</button>
+                        <button class="border border-white text-white hover:bg-white hover:text-indigo-600 px-6 py-3 rounded-lg font-medium transition-smooth">Learn More</button>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center" data-aos="fade-left">
+                    <img src="http://static.photos/technology/1024x576/1" alt="Premium Laptop" class="rounded-lg shadow-2xl max-w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose Noutbook?</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Our laptops are built with premium materials and cutting-edge technology to deliver exceptional performance.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md text-center" data-aos="fade-up">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="zap" class="text-indigo-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Lightning Fast</h3>
+                    <p class="text-gray-600">Equipped with the latest processors and SSDs for blazing fast performance.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="battery" class="text-indigo-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">All-Day Battery</h3>
+                    <p class="text-gray-600">Optimized power efficiency gives you up to 18 hours of battery life.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="award" class="text-indigo-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Premium Build</h3>
+                    <p class="text-gray-600">Crafted from aerospace-grade aluminum for durability and elegance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Featured Products</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Discover our latest collection of high-performance laptops</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition-smooth" data-aos="fade-up">
+                    <div class="p-4">
+                        <img src="http://static.photos/technology/640x360/2" alt="Noutbook Pro" class="w-full h-48 object-contain">
+                    </div>
+                    <div class="px-6 py-4">
+                        <div class="font-bold text-xl mb-2">Noutbook Pro</div>
+                        <p class="text-gray-700 text-base mb-4">The ultimate laptop for professionals with 16-core processor and 32GB RAM.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-indigo-600">$1,999</span>
+                            <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg transition-smooth">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition-smooth" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-4">
+                        <img src="http://static.photos/technology/640x360/3" alt="Noutbook Air" class="w-full h-48 object-contain">
+                    </div>
+                    <div class="px-6 py-4">
+                        <div class="font-bold text-xl mb-2">Noutbook Air</div>
+                        <p class="text-gray-700 text-base mb-4">Incredibly thin and light with all-day battery life and stunning display.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-indigo-600">$1,299</span>
+                            <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg transition-smooth">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden transition-smooth" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-4">
+                        <img src="http://static.photos/technology/640x360/4" alt="Noutbook Studio" class="w-full h-48 object-contain">
+                    </div>
+                    <div class="px-6 py-4">
+                        <div class="font-bold text-xl mb-2">Noutbook Studio</div>
+                        <p class="text-gray-700 text-base mb-4">Powerful creative workstation with dedicated graphics and color-accurate display.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-indigo-600">$2,499</span>
+                            <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg transition-smooth">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <button class="border-2 border-indigo-600 text-indigo-600 hover:bg-indigo-600 hover:text-white px-6 py-3 rounded-lg font-medium transition-smooth">View All Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">What Our Customers Say</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Trusted by professionals and creatives worldwide</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/1" alt="Sarah Johnson">
+                        </div>
+                        <div class="ml-4">
+                            <div class="font-medium">Sarah Johnson</div>
+                            <div class="text-gray-500">Graphic Designer</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"The Noutbook Pro has completely transformed my workflow. The color accuracy is perfect for my design work and the performance is incredible."</p>
+                    <div class="mt-4 flex text-yellow-400">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/2" alt="Michael Chen">
+                        </div>
+                        <div class="ml-4">
+                            <div class="font-medium">Michael Chen</div>
+                            <div class="text-gray-500">Software Engineer</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"I've never used a laptop this fast. Compiling code is lightning quick and the keyboard is perfect for long coding sessions."</p>
+                    <div class="mt-4 flex text-yellow-400">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/3" alt="Emma Rodriguez">
+                        </div>
+                        <div class="ml-4">
+                            <div class="font-medium">Emma Rodriguez</div>
+                            <div class="text-gray-500">Video Editor</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Editing 4K video is smooth as butter on the Noutbook Studio. The dedicated GPU makes all the difference for my work."</p>
+                    <div class="mt-4 flex text-yellow-400">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-indigo-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Experience the Future of Computing?</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">Join thousands of professionals who have already upgraded to Noutbook.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <button class="bg-white text-indigo-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-medium text-lg transition-smooth">Shop Now</button>
+                <button class="border-2 border-white hover:bg-white hover:text-indigo-600 px-8 py-4 rounded-lg font-medium text-lg transition-smooth">Contact Sales</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Products</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Laptops</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Accessories</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Software</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Gift Cards</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Warranty</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Repairs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">About</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Newsroom</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Connect</h3>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-smooth"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-smooth"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-smooth"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-smooth"><i data-feather="youtube"></i></a>
+                    </div>
+                    <p class="text-gray-400">Subscribe to our newsletter</p>
+                    <div class="mt-2 flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 text-white px-4 py-2 rounded-l-lg focus:outline-none w-full">
+                        <button class="bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-r-lg transition-smooth">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i data-feather="cpu" class="text-indigo-400 h-6 w-6"></i>
+                    <span class="ml-2 text-lg font-bold">Noutbook</span>
+                </div>
+                <div class="text-gray-400 text-sm">
+                    &copy; 2023 Noutbook Inc. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>

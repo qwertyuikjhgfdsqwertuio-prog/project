@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chevy Malibu & Cobalt Showcase</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0066cc',
+                        secondary: '#ff3300'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .car-card {
+            transition: all 0.3s ease;
+        }
+        .car-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('http://static.photos/automotive/1200x630/1');
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div id="vanta-bg" class="fixed top-0 left-0 w-full h-full -z-10"></div>
+    
+    <!-- Navigation -->
+    <nav class="bg-white bg-opacity-90 shadow-lg fixed w-full z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between">
+                <div class="flex space-x-7">
+                    <div>
+                        <a href="#" class="flex items-center py-4 px-2">
+                            <i data-feather="car" class="text-primary h-8 w-8 mr-2"></i>
+                            <span class="font-semibold text-gray-900 text-lg">Chevy Dreams</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="#" class="py-4 px-2 text-gray-900 font-semibold hover:text-primary transition duration-300">Home</a>
+                    <a href="#" class="py-4 px-2 text-gray-900 font-semibold hover:text-primary transition duration-300">Malibu</a>
+                    <a href="#" class="py-4 px-2 text-gray-900 font-semibold hover:text-primary transition duration-300">Cobalt</a>
+                    <a href="#" class="py-4 px-2 text-gray-900 font-semibold hover:text-primary transition duration-300">Gallery</a>
+                    <a href="#" class="py-4 px-2 text-gray-900 font-semibold hover:text-primary transition duration-300">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="outline-none mobile-menu-button">
+                        <i data-feather="menu" class="h-6 w-6 text-gray-900"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section bg-cover bg-center text-white pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-5xl font-bold mb-6">Chevrolet Malibu & Cobalt</h1>
+            <p class="text-xl mb-8">Discover the power and elegance of these iconic vehicles</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="bg-primary hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full transition duration-300 flex items-center">
+                    <i data-feather="book-open" class="mr-2"></i> Learn More
+                </button>
+                <button class="bg-secondary hover:bg-red-700 text-white font-bold py-3 px-6 rounded-full transition duration-300 flex items-center">
+                    <i data-feather="shopping-cart" class="mr-2"></i> Find a Dealer
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 py-16">
+        <!-- Featured Cars Section -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-12">Featured Models</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Malibu Card -->
+                <div class="car-card bg-white rounded-xl overflow-hidden shadow-lg">
+                    <img src="http://static.photos/automotive/1024x576/10" alt="Chevrolet Malibu" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Chevrolet Malibu</h3>
+                        <p class="text-gray-600 mb-4">The perfect blend of style, comfort, and performance</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Premium</span>
+                            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">Efficient</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded">Spacious</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold">From $22,995</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition duration-300">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cobalt Card -->
+                <div class="car-card bg-white rounded-xl overflow-hidden shadow-lg">
+                    <img src="http://static.photos/automotive/1024x576/15" alt="Chevrolet Cobalt" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Chevrolet Cobalt</h3>
+                        <p class="text-gray-600 mb-4">Compact size with impressive performance</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded">Sporty</span>
+                            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">Efficient</span>
+                            <span class="bg-yellow-100 text-yellow-800 text-xs font-semibold px-2.5 py-0.5 rounded">Affordable</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold">From $15,995</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition duration-300">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specifications Section -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-12">Technical Specifications</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-primary border-b pb-2">Malibu</h3>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between">
+                            <span class="font-medium">Engine:</span>
+                            <span>1.5L Turbo / 2.0L Turbo</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Horsepower:</span>
+                            <span>160-250 HP</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">MPG:</span>
+                            <span>29 city / 36 highway</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Seating:</span>
+                            <span>5 adults</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Cargo Space:</span>
+                            <span>15.7 cu.ft.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-secondary border-b pb-2">Cobalt</h3>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between">
+                            <span class="font-medium">Engine:</span>
+                            <span>2.2L / 2.4L</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Horsepower:</span>
+                            <span>145-173 HP</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">MPG:</span>
+                            <span>25 city / 34 highway</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Seating:</span>
+                            <span>5 adults</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Cargo Space:</span>
+                            <span>13.9 cu.ft.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Preview -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center mb-12">Gallery</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="http://static.photos/automotive/320x240/20" alt="Malibu Front" class="rounded-lg shadow hover:opacity-90 transition duration-300 cursor-pointer">
+                <img src="http://static.photos/automotive/320x240/21" alt="Malibu Interior" class="rounded-lg shadow hover:opacity-90 transition duration-300 cursor-pointer">
+                <img src="http://static.photos/automotive/320x240/22" alt="Cobalt Front" class="rounded-lg shadow hover:opacity-90 transition duration-300 cursor-pointer">
+                <img src="http://static.photos/automotive/320x240/23" alt="Cobalt Interior" class="rounded-lg shadow hover:opacity-90 transition duration-300 cursor-pointer">
+            </div>
+            <div class="text-center mt-6">
+                <button class="bg-primary hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition duration-300 flex items-center mx-auto">
+                    <i data-feather="image" class="mr-2"></i> View Full Gallery
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="text-xl font-bold mb-4">Chevy Dreams</h3>
+                <p class="text-gray-400">Your ultimate guide to Chevrolet Malibu and Cobalt vehicles.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Malibu</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Cobalt</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Gallery</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Resources</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Brochures</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Test Drives</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">FAQ</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Contact Us</h4>
+                <div class="flex items-center mb-2">
+                    <i data-feather="mail" class="mr-2 text-gray-400"></i>
+                    <span class="text-gray-400">info@chevydreams.com</span>
+                </div>
+                <div class="flex items-center mb-2">
+                    <i data-feather="phone" class="mr-2 text-gray-400"></i>
+                    <span class="text-gray-400">+1 (800) 555-CHEVY</span>
+                </div>
+                <div class="flex space-x-4 mt-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i data-feather="youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
+            <p>&copy; 2023 Chevy Dreams. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Vanta.js background
+        VANTA.WAVES({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x0066cc,
+            shininess: 35.00,
+            waveHeight: 15.00,
+            waveSpeed: 0.95,
+            zoom: 0.85
+        });
+
+        // Mobile menu toggle
+        const btn = document.querySelector('.mobile-menu-button');
+        const menu = document.querySelector('.mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>

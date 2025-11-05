@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportli - Jismoniy Tarbiya Portal</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-feather="activity" class="text-primary h-8 w-8"></i>
+                <span class="text-xl font-bold text-gray-800">Sportli</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#" class="text-primary font-medium">Bosh Sahifa</a>
+                <a href="#" class="text-gray-600 hover:text-primary">Mashqlar</a>
+                <a href="#" class="text-gray-600 hover:text-primary">Ovqatlanish</a>
+                <a href="#" class="text-gray-600 hover:text-primary">Zal Jadvali</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu" class="h-6 w-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Jismoniy Tarbiya Sog'lom Hayot Kaliti</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">To'g'ri mashqlar, muvozanatli ovqatlanish va optimal jadval - barchasi bir joyda</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button class="bg-white text-primary px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition">Boshlash</button>
+                <button class="border-2 border-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:bg-opacity-10 transition">Ko'proq Bilish</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Sportli Nima Taklif Eta oladi?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="bg-primary bg-opacity-10 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="dumbbell" class="text-primary h-6 w-6"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Mashqlar</h3>
+                    <p class="text-gray-600">Har xil mushaklar guruhi uchun mos mashqlar va ularni to'g'ri bajarish usullari</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="bg-secondary bg-opacity-10 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="coffee" class="text-secondary h-6 w-6"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Ovqatlanish</h3>
+                    <p class="text-gray-600">Sportchilar uchun foydali ovqatlar va ularni tayyorlash usullari</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="bg-primary bg-opacity-10 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="calendar" class="text-primary h-6 w-6"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Zal Jadvali</h3>
+                    <p class="text-gray-600">Sport zalining eng kam band bo'lgan vaqtlari haqida ma'lumot</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercise Section -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/sport/640x360/1" alt="Mashqlar" class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-4 text-gray-800">To'g'ri Mashqlar</h2>
+                    <p class="text-gray-600 mb-6">Har bir mushak guruhi uchun maxsus tuzilgan mashqlar to'plami. Professional murabbiylar tomonidan tavsiya etilgan usullar.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary mr-2 mt-1"></i>
+                            <span>Quvvat mashqlari</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary mr-2 mt-1"></i>
+                            <span>Kardio mashqlari</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary mr-2 mt-1"></i>
+                            <span>Bo'y uzaytirish mashqlari</span>
+                        </li>
+                    </ul>
+                    <button class="mt-6 bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-600 transition">Barcha Mashqlar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-8">
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/food/640x360/2" alt="Ovqatlanish" class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-4 text-gray-800">To'g'ri Ovqatlanish</h2>
+                    <p class="text-gray-600 mb-6">Sport bilan shug'ullanishda to'g'ri ovqatlanish muvaffaqiyatning kalitidir. Biz sizga moslashtirilgan ovqatlanish rejalarini taklif etamiz.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <i data-feather="sunrise" class="text-secondary h-6 w-6 mb-2"></i>
+                            <h4 class="font-medium">Nonushta</h4>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <i data-feather="sun" class="text-secondary h-6 w-6 mb-2"></i>
+                            <h4 class="font-medium">Tushlik</h4>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <i data-feather="moon" class="text-secondary h-6 w-6 mb-2"></i>
+                            <h4 class="font-medium">Kechki Ovqat</h4>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <i data-feather="activity" class="text-secondary h-6 w-6 mb-2"></i>
+                            <h4 class="font-medium">Sport Oldidan</h4>
+                        </div>
+                    </div>
+                    <button class="bg-secondary text-white px-6 py-3 rounded-lg font-medium hover:bg-secondary 600 transition">Ovqat Rejalari</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gym Schedule Section -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Zal Jadvali</h2>
+            <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-xl font-semibold">Haftalik Bandlik</h3>
+                        <div class="flex items-center space-x-2">
+                            <i data-feather="calendar" class="text-primary"></i>
+                            <span>Keyingi 7 kun</span>
+                        </div>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <thead>
+                                <tr class="text-left border-b">
+                                    <th class="pb-2">Kun</th>
+                                    <th class="pb-2">Vaqt</th>
+                                    <th class="pb-2">Bandlik</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y">
+                                <tr>
+                                    <td class="py-3 font-medium">Dushanba</td>
+                                    <td class="py-3">18:00-20:00</td>
+                                    <td class="py-3">
+                                        <div class="w-full bg-gray-200 rounded-full h-2">
+                                            <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-medium">Seshanba</td>
+                                    <td class="py-3">17:00-19:00</td>
+                                    <td class="py-3">
+                                        <div class="w-full bg-gray-200 rounded-full h-2">
+                                            <div class="bg-primary h-2 rounded-full" style="width: 65%"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-medium">Chorshanba</td>
+                                    <td class="py-3">16:00-18:00</td>
+                                    <td class="py-3">
+                                        <div class="w-full bg-gray-200 rounded-full h-2">
+                                            <div class="bg-primary h-2 rounded-full" style="width: 45%"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-medium">Payshanba</td>
+                                    <td class="py-3">12:00-14:00</td>
+                                    <td class="py-3">
+                                        <div class="w-full bg-gray-200 rounded-full h-2">
+                                            <div class="bg-primary h-2 rounded-full" style="width: 30%"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-medium">Juma</td>
+                                    <td class="py-3">19:00-21:00</td>
+                                    <td class="py-3">
+                                        <div class="w-full bg-gray-200 rounded-full h-2">
+                                            <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Foydalanuvchilarimiz Fikrlari</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Akmal T.</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Sportli yordami bilan o'zim uchun eng qulay vaqtni topib, mashg'ulotlarimni tartibga soldim. Ovqatlanish bo'yicha maslahatlar ham juda foydali."</p>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/2" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Dilnoza S.</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Mashqlarni to'g'ri bajarishni o'rgandim, shu tufayli jarohatlardan xoli bo'ldim. Endi har kuni sport bilan shug'ullanaman."</p>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/3" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Jasur K.</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Ovqatlanish bo'yicha maslahatlar juda sifatli va amaliy. 3 oy ichida 8 kg vazn yo'qotdim va mushak massam oshdi."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-r from-primary to-secondary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Sog'lom Hayotga Birinchi Qadamni Qo'ying</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Bugundan boshlab sport bilan shug'ullaning va hayotingizni yaxshilang</p>
+            <button class="bg-white text-primary px-8 py-4 rounded-lg font-bold hover:bg-gray-100 transition shadow-lg">A'zo Bo'lish</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="activity" class="text-primary h-6 w-6"></i>
+                        <span class="text-xl font-bold">Sportli</span>
+                    </div>
+                    <p class="text-gray-400">Jismoniy tarbiya va sog'lom turmush tarzi uchun barcha kerakli narsalar bir joyda</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Sahifalar</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Bosh Sahifa</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Mashqlar</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Ovqatlanish</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Zal Jadvali</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Aloqa</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2 h-4 w-4"></i>
+                            info@sportli.uz
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2 h-4 w-4"></i>
+                            +998 90 123 45 67
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="map-pin" class="mr-2 h-4 w-4"></i>
+                            Toshkent shahri
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Ijtimoiy Tarmoqlar</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-gray-700 hover:bg-gray-600 h-10 w-10 rounded-full flex items-center justify-center transition">
+                            <i data-feather="facebook" class="h-5 w-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 hover:bg-gray-600 h-10 w-10 rounded-full flex items-center justify-center transition">
+                            <i data-feather="instagram" class="h-5 w-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 hover:bg-gray-600 h-10 w-10 rounded-full flex items-center justify-center transition">
+                            <i data-feather="twitter" class="h-5 w-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 hover:bg-gray-600 h-10 w-10 rounded-full flex items-center justify-center transition">
+                            <i data-feather="youtube" class="h-5 w-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 Sportli. Barcha huquqlar himoyalangan</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

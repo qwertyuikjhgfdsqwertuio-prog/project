@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>uyga buyurtma</title>
+    <style>
+        body{
+font: optional;sans-serif
+max-width: 400px;
+margin: auto;
+padding: 20px;}
+label{
+display: block;
+margin-top: 15px;
+}
+input,select,button{
+width: 100%;
+padding: 10px;
+margin-top: 15px;
+}
+.success{
+color: green;
+    margin-top: 15px;
+}
+    </style>
+</head>
+<body>
+  <h2>uyga buyurtma xizmati</h2>  
+  <label for="category">kategoriya</label>
+  <select id="category">
+    <option value="ovqat">ovqat</option>
+    <option value="usta">usta</option>
+    <option value="taksi">taksi</option>
+  </select>
+  <label for="addres">manzil:</label>
+  <input type="text" id="addres" placeholder=yunisobod,chilonzor,...../>
+  <label for="phone"> telifon raqam   </label>
+  <input type="tel" id="phone" placeholder="+998901234567"/>
+  <button onclick ="send0rder()">   buyurtma berish</button>
+  <p id="message" class="success"></p>
+  <script>
+    function send0rder() {
+const categoriya= document.getElementById( 'category').value;
+const address= document. getElementById ('adress'). value;
+const phone= document.getElementById('phone').value
+if alert('iltimos,barcha maydonlarni toldiring.');
+return;
+}
+document.getElementById('message').innerText=
+buyurtma yuborlidi!
+/nKategorya{category} category manzil:{  adress} tel:{phone}
+
+</script>
+</body>
+</html>

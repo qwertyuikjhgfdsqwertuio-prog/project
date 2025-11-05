@@ -1,0 +1,1133 @@
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyRent - Avtomobil Ijarasi</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="wd.css" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="top-bar">
+                <div class="logo">
+                    <h1>MY<span>RENT</span></h1>
+                    <p>AVTOTURARGOH</p>
+                </div>
+                <nav class="nav-menu">
+                    <a href="#">FOYDALANISH SHARTLARI</a>
+                    <a href="#">SHARHLAR</a>
+                    <a href="#">BIZ HAQIMIZDA</a>
+                    <a href="#">KONTAKTLAR</a>
+                    <div class="lang">UZ ▼</div>
+                    <button class="btn-orange">Maslahat</button>
+                </nav>
+            </div>
+
+            <div class="hero">
+                <div class="hero-text">
+                    <h1>Toshkentda 10 daqiqada avtomobil ijarasi</h1>
+                    <p>
+                        Avtomobilni <span class="orange-text">depozitsiz</span><br />
+                        faqat bizda ijaraga olish imkoniyati
+                    </p>
+                    <button class="btn-outline">Avtomobilni tanlang</button>
+                </div>
+                <div class="hero-img">
+            <img src="https://s.auto.drom.ru/i24207/c/photos/fullsize/daewoo/nexia/daewoo_nexia_695418.jpg" alt="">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" alt="Qizil avtomobil" class="car-img" />
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SO'ROV QOLDIRISH BO'LIMI -->
+        <section class="request-section">
+            <div class="container">
+                <div class="request-box">
+                    <h3>So'rov qoldiring va biz sizning byudjetingizga mos mashina tanlaymiz</h3>
+                    <form class="request-form">
+                        <input type="text" placeholder="Ismingiz" required>
+                        <div class="phone-input">
+                            <span>+</span>
+                            <input type="tel" placeholder="Raqamingizni kiriting" required>
+                        </div>
+                        <button type="submit" class="btn-orange">Yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- AVTOMOBIL MODELLARI BO'LIMI -->
+        <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://yuz.uz/imageproxy/1200x/https://yuz.uz/file/news/72a2f13ce801609a3309410100490d13.jpg" alt="Chevrolet Spark">
+                                        </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>Chevrolet Spark</h2>
+                            <p class="car-type">Xetchbek</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>350 000 so'm</td>
+                                        <td>330 000 so'm</td>
+                                        <td>280 000 so'm</td>
+                                        <td>250 000 so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>400 000 so'm</td>
+                                        <td>380 000 so'm</td>
+                                        <td>350 000 so'm</td>
+                                        <td>300 000 so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+              <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://www.gazeta.uz/media/img/2016/05/QnC5CZ14625441067427_b.jpg" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>Chevrolet Nexia 3</h2>
+                            <p class="car-type">Sedan</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>500 000 so'm</td>
+                                        <td>450 000 so'm</td>
+                                        <td>400 000 so'm</td>
+                                        <td>350 000 so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>600 000 so'm</td>
+                                        <td>580 000 so'm</td>
+                                        <td>500 000 so'm</td>
+                                        <td>480 000 so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+                      <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://lionmotors.uz/wp-content/uploads/2020/11/cobalt4.jpg" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>Chevrolet Cobalt</h2>
+                            <p class="car-type">Sedan</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>500 000 so'm</td>
+                                        <td>450 000 so'm</td>
+                                        <td>400 000 so'm</td>
+                                        <td>350 000 so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>600 000 so'm</td>
+                                        <td>580 000 so'm</td>
+                                        <td>500 000 so'm</td>
+                                        <td>400 000 so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+                              <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://storage.kun.uz/source/9/qWANFbVq4mv4xM4E2dvAASMnUfviqC1w.jpg" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>Chevrolet Gentra</h2>
+                            <p class="car-type">Sedan</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>500 000 so'm</td>
+                                        <td>450 000 so'm</td>
+                                        <td>400 000 so'm</td>
+                                        <td>350 000 so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>600 000 so'm</td>
+                                        <td>580 000 so'm</td>
+                                        <td>500 000 so'm</td>
+                                        <td>400 000 so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+                    <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://image.made-in-china.com/202f0j00AfsoqWmcQbuO/Good-Performance-Byd-Chazor-Hybrid-New-Electric-Vehicle.webp" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>BYD Chazor</h2>
+                            <p class="car-type">Sedan</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>1 200 000 so'm</td>
+                                        <td>1 100 000 so'm</td>
+                                        <td>850 000 so'm</td>
+                                        <td>700 000 <br> so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>1 400 000 so'm</td>
+                                        <td>1 200 000 so'm</td>
+                                        <td>900 000 so'm</td>
+                                        <td>800 000 <br> so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+                                      <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://cdn-uz.kursiv.media/wp-content/uploads/2025/07/photo_2025-07-09_20-44-03.jpg" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>Chevrolet Onix</h2>
+                            <p class="car-type">Sedan</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>750 000 so'm</td>
+                                        <td>650 000 so'm</td>
+                                        <td>450 000 so'm</td>
+                                        <td>350 000 so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>800 000 so'm</td>
+                                        <td>700 000 so'm</td>
+                                        <td>500 000 so'm</td>
+                                        <td>400 000 so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        
+                                      <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://frankfurt.apollo.olxcdn.com/v1/files/74bap11sdknu3-UZ/image" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>Chevrolet Malibu 2</h2>
+                            <p class="car-type">Sedan</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>1 200 000 so'm</td>
+                                        <td>1 100 000 so'm</td>
+                                        <td>900 000 so'm</td>
+                                        <td>750 000 <br> so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>1 400 000 so'm</td>
+                                        <td>1 300 000 so'm</td>
+                                        <td>1 150 000 so'm</td>
+                                        <td>1 100 000 <br> so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+            <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://www.gazeta.uz/media/img/2018/09/78pcl215365748748198_l.jpg" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>Chevrolet Captiva</h2>
+                            <p class="car-type">Sedan</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>900 000 so'm</td>
+                                        <td>800 000 so'm</td>
+                                        <td>700 000 so'm</td>
+                                        <td>550 000 <br> so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>1 200 000 so'm</td>
+                                        <td>1 100 000 so'm</td>
+                                        <td>900 000 so'm</td>
+                                        <td>750 000 <br> so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+                         <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://www.ixbt.com/img/n1/news/2024/6/4/fc9f4556-a78f-42d2-8971-35b7cd8fc40d_large.png" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>BYD Song Plus EV/DM</h2>
+                            <p class="car-type">Krossover</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>1 800 000 so'm</td>
+                                        <td>1 700 000 so'm</td>
+                                        <td>1 450 000 so'm</td>
+                                        <td>1 300 000 <br> so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>1 900 000 so'm</td>
+                                        <td>1 750 000 so'm</td>
+                                        <td>1 600 000 so'm</td>
+                                        <td>1 400 000 <br> so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+                             <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREaPUTAcxPWikphyYWbVPlJPuX6rGF8KJSfg&s" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>BYD Seagull</h2>
+                            <p class="car-type">Xetchbek</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>650 000 so'm</td>
+                                        <td>600 000 so'm</td>
+                                        <td>500 000 so'm</td>
+                                        <td>400 000 <br> so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>750 000 so'm</td>
+                                        <td>700 000 so'm</td>
+                                        <td>600 000 so'm</td>
+                                        <td>450 000 <br> so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+                                    <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn1zM0hBqtbnFrUgHP1l4GebN8HuQ8zGh2kg&s" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>KIA karnavali (2016-2018)</h2>
+                            <p class="car-type">Mikroavtobus</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>1 500 000 so'm</td>
+                                        <td>1 300 000 so'm</td>
+                                        <td>1 050 000 so'm</td>
+                                        <td>1 000 000 so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>1 550 000 so'm</td>
+                                        <td>1 400 000 so'm</td>
+                                        <td>1 150 000 so'm</td>
+                                        <td>950 000 <br> so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+                          <section class="models-section">
+            <div class="container">
+                <h2 class="section-title">AVTOPARK</h2>
+                <div class="car-card">
+                    <div class="car-card-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbu6wQA0yHrDAuTstxsRZaF2MEEqCJQvr9bg&s" alt="Chevrolet Spark">
+                    </div>
+                    <div class="car-card-details">
+                        <div class="car-info-header">
+                            <h2>KIA karnavali (2022-2024)</h2>
+                            <p class="car-type">Mikroavtobus</p>
+                        </div>
+                        <div class="pricing-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Tarif / kunlar soni</th>
+                                        <th>1-3 kun</th>
+                                        <th>3-14 kun</th>
+                                        <th>14-30 kun</th>
+                                        <th>30 kundan boshlab</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>"Toshkent / Toshkent viloyati"</strong> tarifi</td>
+                                        <td>2 000 000 so'm</td>
+                                        <td>1 800 000 so'm</td>
+                                        <td>1 600 000 so'm</td>
+                                        <td>1 400 000 <br> so'm</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>"Butun O'zbekiston"</strong> tarifi</td>
+                                        <td>2 200 000 so'm</td>
+                                        <td>2 000 000 so'm</td>
+                                        <td>1 800 000 so'm</td>
+                                        <td>1 500 000 <br> so'm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="car-features">
+                            <div class="feature-item">
+                                <i class="ph ph-wind"></i>
+                                <span>A/C</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-gear"></i>
+                                <span>Avtomatik uzatish</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="ph ph-users"></i>
+                                <span>5</span>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-orange">Hozir band qiling</button>
+                            <button class="btn-outline">Menejer bilan bog'lanish</button>
+                            <div class="social-icons">
+                                <a href="#"><i class="ph-fill ph-telegram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                                <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+      <section class="xizmatlar">
+    <h2>Qo'shimcha xizmatlar</h2>
+
+
+    <div class="xizmatlar-container">
+      <div class="xizmatlar-col">
+        <div class="box">
+          <h3>Avtomobilni etkazib berish / qaytarish:</h3>
+          <ul>
+            <li>ish vaqtida (9:00 – 20:00) – 100 000 so‘m</li>
+            <li>ish vaqtidan tashqari (20:00 – 09:00) – 250 000 so‘m</li>
+          </ul>
+          <p><strong>Hududlarga topshirish va qaytarish:</strong><br>
+          Hududlarga 1 000 000 so‘mdan</p>
+        </div>
+
+        <div class="box">
+          <h3>To‘liq rang berish (derazalar)</h3>
+          <p>Kuniga 100 000 so‘m</p>
+        </div>
+
+        <div class="box">
+          <h3>Qo‘shimcha ishonchnoma</h3>
+          <p>200 000 so‘m</p>
+        </div>
+
+        <div class="box">
+          <h3>Avtomobilni yuvilmagan holda qaytarish:</h3>
+          <p>Yengil avtomobillar – 100 000 so‘m<br>
+          Jip/miniven – 200 000 so‘m</p>
+        </div>
+      </div>
+
+
+
+
+   <section class="jarimalar">
+    <h2>Yo‘l harakati qoidalarini buzganlik uchun jarimalar</h2>
+    <p class="subtitle">2025 YIL UCHUN</p>
+
+    <div class="jarimalar-container">
+      <div class="column">
+        <div class="card">
+          <p><strong>"Kamar"</strong> uchun jarima</p>
+          <span>187 500 so‘m</span>
+        </div>
+
+        <div class="card">
+          <p><strong>20 km/soat</strong> tezlikka erishish uchun jarima</p>
+          <span>375 000 so‘m</span>
+        </div>
+
+        <div class="card">
+          <p><strong>40 km/soatdan yuqori</strong> tezlikda harakatlanish uchun jarima</p>
+          <span>3 337 500 so‘m</span>
+        </div>
+
+        <div class="card">
+          <p><strong>Qizil chiroq</strong> uchun jarima va qizil chiroqda to‘xtash chizig‘ini kesib o‘tish uchun jarima</p>
+          <span>1 125 000 so‘m</span>
+        </div>
+      </div>
+
+      <div class="column">
+        <div class="card">
+          <p><strong>"Haddan tashqari yuk"</strong>, "piyoda" yoki markalash talablarini buzish uchun jarima</p>
+          <span>375 000 so‘m</span>
+        </div>
+
+        <div class="card">
+          <p><strong>Tezlikni 20 dan 40 km/soatgacha oshirish</strong> uchun jarima</p>
+          <span>1 875 000 so‘m</span>
+        </div>
+
+        <div class="card">
+          <p><strong>Noto‘g‘ri joyda</strong> to‘xtaganingiz uchun yaxshi</p>
+          <span>750 000 so‘m</span>
+        </div>
+
+        <div class="card">
+          <p><strong>Haydash paytida</strong> telefondan foydalanish va gaplashish uchun yaxshi</p>
+          <span>1 125 000 so‘m</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+
+ <section class="yoriqnoma">
+    <h2>Agar ijaraga olingan mashinada baxtsiz hodisaga duch kelsangiz nima qilish kerak</h2>
+    <p class="subtitle">Ijaraga olingan mashinada baxtsiz hodisa yuz berganda ko‘rish kerak bo‘lgan 5 qadam:</p>
+
+    <ul class="steps">
+      <li><strong>Vaziyatni baholang.</strong> Birinchidan, hamma xavfsiz va hech kim jabrlanmaganligiga ishonch hosil qiling. Avtomobildan 3-5 metr masofada favqulodda to‘xtash belgisini o‘rnating. Agar jabrlanganlar bo‘lsa, darhol 112 raqamiga qo‘ng‘iroq qiling va baxtsiz hodisa haqida xabar bering. Jabrlanuvchining ahvoli og‘ir bo‘lsa, voqea sodir bo‘lgan joyga yaqin xavfsiz joyga ko‘chiring. Voqea haqida mening ijaraga xabar bering.</li>
+
+
+        <div class="box">
+          <h3>Avtomobilni yuvilmagan holda qaytarish:</h3>
+          <p>Yengil avtomobillar – 100 000 so‘m<br>
+          Jip/miniven – 200 000 so‘m</p>
+        </div>
+      </div>
+
+      <div class="xizmatlar-col">
+        <div class="box free"><h3>Radar detektori</h3><p>Bepul</p></div>
+        <div class="box free"><h3>Telefon uchun avtomobil zaryadlovchi</h3><p>Bepul</p></div>
+        <div class="box free"><h3>Telefon ushlagichi</h3><p>Bepul</p></div>
+        <div class="box free"><h3>Bolalar uchun avtomobil o‘rindiqlari</h3><p>Bepul</p></div>
+        <div class="box free"><h3>Kuchlanish inverteri 12/220v</h3><p>Bepul</p></div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  
+
+
+
+
+
+ <section class="yoriqnoma">
+    <h2>Agar ijaraga olingan mashinada baxtsiz hodisaga duch kelsangiz nima qilish kerak</h2>
+    <p class="subtitle">Ijaraga olingan mashinada baxtsiz hodisa yuz berganda ko‘rish kerak bo‘lgan 5 qadam:</p>
+
+    <ul class="steps">
+      <li><strong>Vaziyatni baholang.</strong> Birinchidan, hamma xavfsiz va hech kim jabrlanmaganligiga ishonch hosil qiling. Avtomobildan 3-5 metr masofada favqulodda to‘xtash belgisini o‘rnating. Agar jabrlanganlar bo‘lsa, darhol 112 raqamiga qo‘ng‘iroq qiling va baxtsiz hodisa haqida xabar bering. Jabrlanuvchining ahvoli og‘ir bo‘lsa, voqea sodir bo‘lgan joyga yaqin xavfsiz joyga ko‘chiring. Voqea haqida mening ijaraga xabar bering.</li>
+
+
+      <li><strong>Menejeringizga qo‘ng‘iroq qiling.</strong> Baxtsiz hodisa haqida xabar berish uchun "Mening ijaram" bo‘limida biz bilan bog‘laning. Voqea sodir bo‘lgan hamma narsani aytib bering va bizga joylashuvingizni ayting. O‘sha paytda sizga xizmat ko‘rsatadigan menejering raqamini va ismini, shuningdek, suhbat natijasida u sizga beradigan har qanday tavsiyalarni yozing.</li>
+
+      <li><strong>Baxtsiz hodisa haqida iloji boricha foydali ma'lumotlarni to‘plang.</strong> Baxtsiz hodisa joyini va ikkala mashinaga zarar yetkazishning fotosuratlari/videolarini oling. Voqea sodir bo‘lgan boshqa tomondan ko‘rib chiqish uchun o‘z hujjatlarini (haydovchilik guvohnomasi, transport vositasini ro‘yxatdan o‘tkazish guvohnomasi, sug‘urta polisi) taqdim etishini so‘rang, suratga oling. Baxtsiz hodisa guvohlarini topishga harakat qiling va bu haqida toza qog‘ozga yozing yoki video intervyu yozib oling.</li>
+
+      <li><strong>Mashinga g‘amxo‘rlik qiling.</strong> Siz butun ijara muddati davomida avtomobil uchun javobgarsiz. Agar mashina ishlayotgan bo‘lsa va Mening ijara menejerim keyingi harakatga ruxsat bergan bo‘lsa, kompaniya menejeri ijara muddati tugaguncha sayohatni davom ettirishga rozi bo‘lmasa, avtohalokat to‘g‘risida dalolatnoma to‘ldirish va kompaniya rahbari bilan birgalikda zararni qayd etish uchun ijara kompaniyasining ofisiga borishingiz kerak. Agar transport vositasini mustaqil ravishda ishlatish mumkin bo‘lmasa, bu haqida menejerga xabar berishingiz va avtohalokat sodir bo‘lgan joydan tortib olishni so‘rashingiz kerak. Bunday holda, shikastlangan avtomobilni olib ketish bilan bog‘liq xarajatlar ijarachi tomonidan qoplanadi.</li>
+
+      <li><strong>Ijara kompaniyasiga hisobot yuboring.</strong> Voqea haqida hisobotda siz voqea tafsilotlarini tasvirlab berishingiz, transport vositasiga etkazilgan zararni qayd etishingiz va voqea sodir bo‘lgan boshqa ishtirokchilar haqida ma’lumot berishingiz kerak.</li>
+    </ul>
+  </section>
+<br>
+<br>
+
+
+  <br><br><br><br><br><br>
+
+    <main>
+        <div class="form-container">
+            <h1>So'rov qoldiring va biz sizning byudjetingizga mos mashina tanlaymiz</h1>
+            <form action="#" method="POST" class="request-form">
+                <input type="text" name="name" placeholder="Ismingiz">
+                <input type="tel" name="phone" placeholder="+998 __ ___ __ __">
+                <button type="submit">Yuborish</button>
+            </form>
+
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Toshkent sh, Mirzo Ulug'bek tumani, 51-uy</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>9:00 - 20:00</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+998 97 735 31 12<br>+998 97 716 31 12</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>myrent1925@gmail.com</span>
+                </div>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </main>
+
+
+    <footer>
+        <nav class="footer-nav">
+            <a href="#">AVTOTURARGOH</a>
+            <a href="#">FOYDALANISH SHARTLARI</a>
+            <a href="#">TURISTIK RAHBAR</a>
+            <a href="#">SHARHLAR</a>
+            <a href="#">JARAIMALAR</a>
+            <a href="#">BAXTSIZ HODISA BO'LGAN TAQDIRDA KO'RSATMALAR</a>
+            <a href="#">YANGILIKLAR</a>
+            <a href="#">BIZ HAQIMIZDA</a>
+        </nav>
+        <div class="footer-credit">
+            Kiranada ishlab chiqilgan
+        </div>
+    </footer>
+    
+    <script src="./app.js"></script>
+</body>
+</html>
+
+</head>
+<body>
+    
+</body>
+</html>

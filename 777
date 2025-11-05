@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BMW haqida ma'lumot</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(90deg, #001f3f, #0074D9);
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            animation: colorChange 4s infinite alternate;
+        }
+        p {
+            font-size: 1.5em;
+            max-width: 600px;
+            margin: 0 auto;
+            animation: moveUpDown 3s infinite alternate ease-in-out;
+        }
+        @keyframes colorChange {
+            0% { color: #FFFFFF; }
+            50% { color: #FF0000; }
+            100% { color: #FFFFFF; }
+        }
+        @keyframes moveUpDown {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-20px); }
+        }
+        .logo {
+            width: 150px;
+            margin: 30px auto;
+            animation: rotate 6s linear infinite;
+        }
+        @keyframes rotate {
+            from { transform: rotate(0deg);}
+            to { transform: rotate(360deg);}
+        }
+    </style>
+</head>
+<body>
+    <h1>BMW haqida</h1>
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/1024px-BMW.svg.png" alt="BMW logotipi" />
+    <p>
+        BMW (Bayerische Motoren Werke) — Germaniyaning yuqori sifatli avtomobillar va mototsikllar ishlab chiqaruvchi kompaniyasi. BMW o'zining sport avtomobillari va yuqori texnologiyali dizayni bilan mashhur.
+    </p>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urush haqida</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #1d4ed8 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold text-blue-800">Urush Tarixi</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-blue-600">Urush haqida</a>
+                    <a href="#history" class="text-gray-700 hover:text-blue-600">Tarix</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-blue-600">Galereya</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600">Aloqa</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6" data-aos="fade-down">Urush Tarixi</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                Dunyo tarixidagi eng muhim urushlar va ularning oqibatlari haqida to'liq ma'lumot
+            </p>
+            <button class="bg-white text-blue-800 font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300 transform hover:scale-105" data-aos="fade-up" data-aos-delay="400">
+                Ko'proq o'rganish
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-800" data-aos="fade-up">Urush nima?</h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <img src="http://static.photos/history/640x360/1" alt="Urush tasviri" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <p class="text-gray-700 mb-6 text-lg">
+                        Urush - bu ikki yoki undan ortiq davlatlar, ittifoqlar yoki ijtimoiy guruhlar o'rtasidagi qurolli to'qnashuvdir. Urushlar odatda siyosiy, iqtisodiy yoki ideologik kelishmovchiliklar natijasida yuzaga keladi.
+                    </p>
+                    <p class="text-gray-700 mb-6 text-lg">
+                        Tarix davomida urushlar insoniyatning rivojlanishiga katta ta'sir ko'rsatgan. Ba'zi urushlar dunyo tartibini butunlay o'zgartirib yuborgan, yangi davlatlar va imperiyalarning paydo bo'lishiga sabab bo'lgan.
+                    </p>
+                    <div class="flex space-x-4">
+                        <div class="bg-blue-100 p-4 rounded-lg">
+                            <i data-feather="alert-triangle" class="text-blue-600 mb-2"></i>
+                            <h3 class="font-bold text-blue-800">Yo'qotishlar</h3>
+                            <p class="text-sm text-gray-600">Millionlab odamlar halok bo'lgan</p>
+                        </div>
+                        <div class="bg-green-100 p-4 rounded-lg">
+                            <i data-feather="globe" class="text-green-600 mb-2"></i>
+                            <h3 class="font-bold text-green-800">O'zgarishlar</h3>
+                            <p class="text-sm text-gray-600">Dunyo tartibi o'zgargan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-800" data-aos="fade-up">Tarixdagi muhim urushlar</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/war/640x360/1" alt="Birinchi jahon urushi" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Birinchi jahon urushi</h3>
+                        <p class="text-gray-600 mb-4">1914-1918 yillar oralig'ida bo'lgan global urush</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-800 flex items-center">
+                            Batafsil
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/war/640x360/2" alt="Ikkinchi jahon urushi" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Ikkinchi jahon urushi</h3>
+                        <p class="text-gray-600 mb-4">1939-1945 yillar oralig'ida bo'lgan eng halokatli urush</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-800 flex items-center">
+                            Batafsil
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/war/640x360/3" alt="Sovuq urush" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Sovuq urush</h3>
+                        <p class="text-gray-600 mb-4">1947-1991 yillar oralig'idagi geosiyosiy keskinlik</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-800 flex items-center">
+                            Batafsil
+                            <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-800" data-aos="fade-up">Urush fotosuratlari</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in">
+                    <img src="http://static.photos/war/640x360/4" alt="Urush fotosurati" class="w-full h-64 object-cover transform hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/war/640x360/5" alt="Urush fotosurati" class="w-full h-64 object-cover transform hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/war/640x360/6" alt="Urush fotosurati" class="w-full h-64 object-cover transform hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in">
+                    <img src="http://static.photos/war/640x360/7" alt="Urush fotosurati" class="w-full h-64 object-cover transform hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/war/640x360/8" alt="Urush fotosurati" class="w-full h-64 object-cover transform hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/war/640x360/9" alt="Urush fotosurati" class="w-full h-64 object-cover transform hover:scale-105 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-800" data-aos="fade-up">Biz bilan bog'laning</h2>
+            
+            <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 bg-blue-700 text-white p-10" data-aos="fade-right">
+                        <h3 class="text-2xl font-bold mb-6">Ma'lumot uchun</h3>
+                        <div class="flex items-start mb-6">
+                            <i data-feather="mail" class="mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">Email</h4>
+                                <p>info@urush-tarixi.uz</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start mb-6">
+                            <i data-feather="phone" class="mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">Telefon</h4>
+                                <p>+998 90 123 45 67</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="map-pin" class="mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">Manzil</h4>
+                                <p>Toshkent shahri, Yunusobod tumani</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 p-10" data-aos="fade-left">
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 mb-2">Ismingiz</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 mb-2">Xabar</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-blue-700 text-white py-3 px-4 rounded-lg hover:bg-blue-800 transition duration-300 font-medium">
+                                Xabarni yuborish
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-4">Urush Tarixi</h3>
+                    <p class="text-gray-400 max-w-md">
+                        Dunyo tarixidagi eng muhim urushlar va ularning oqibatlari haqida to'liq ma'lumot.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-8 md:gap-16">
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Sahifalar</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#about" class="text-gray-400 hover:text-white transition">Urush haqida</a></li>
+                            <li><a href="#history" class="text-gray-400 hover:text-white transition">Tarix</a></li>
+                            <li><a href="#gallery" class="text-gray-400 hover:text-white transition">Galereya</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-white transition">Aloqa</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Ijtimoiy tarmoqlar</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white transition">
+                                <i data-feather="facebook"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition">
+                                <i data-feather="twitter"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition">
+                                <i data-feather="instagram"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition">
+                                <i data-feather="youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Urush Tarixi. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
